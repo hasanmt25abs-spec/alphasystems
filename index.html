@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="mainHtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habbuşalpha Systems | High-Ticket Automation Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&family=Outfit:wght@300;400;700;900&display=swap');
+        
+        :root { --accent: #2563eb; --dark: #000000; --card: #0a0a0a; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--dark); color: #ffffff; scroll-behavior: smooth; margin: 0; }
+        .en { font-family: 'Outfit', sans-serif; }
+        
+        /* Premium Glow & Glass */
+        .headline { font-size: clamp(2rem, 8vw, 4.8rem); font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
+        .gradient-text { background: linear-gradient(180deg, #ffffff 40%, #60a5fa 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .alpha-panel { background: var(--card); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 40px; transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+        .alpha-panel:hover { border-color: var(--accent); background: rgba(37, 99, 235, 0.03); transform: translateY(-8px); }
+
+        .btn-premium { background: #ffffff; color: #000000; border-radius: 100px; transition: 0.4s; position: relative; overflow: hidden; }
+        .btn-premium:hover { transform: scale(1.05); background: var(--accent); color: #fff; }
+
+        .scarcity-indicator { background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; color: #ef4444; font-size: 0.7rem; font-weight: 900; padding: 4px 15px; border-radius: 50px; animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+        .wa-float { position: fixed; bottom: 40px; left: 40px; z-index: 1000; background: #25d366; width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.2); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/905016640020" target="_blank" class="wa-float">
+        <i class="fa-brands fa-whatsapp text-white"></i>
+    </a>
+
+    <nav class="fixed w-full z-50 px-10 py-8 backdrop-blur-3xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center flex-row-reverse">
+            <div class="text-2xl font-black en tracking-tighter">HABBUŞALPHA <span class="text-blue-600">SYSTEMS</span></div>
+            <div class="hidden lg:flex items-center gap-12 flex-row-reverse text-xs font-black tracking-widest uppercase opacity-60">
+                <a href="#vision" class="hover:text-blue-500 transition">الرؤية</a>
+                <a href="#ecosystem" class="hover:text-blue-500 transition">المنظومة</a>
+                <a href="#integrate" class="hover:text-blue-500 transition">التكامل</a>
+            </div>
+            <div class="flex gap-4">
+                <button onclick="setL('en')" class="en text-[10px] border border-white/10 px-3 py-1 rounded">EN</button>
+                <button onclick="setL('ar')" class="text-[10px] border border-white/10 px-3 py-1 rounded">AR</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center px-6 text-center pt-24">
+        <div class="absolute w-[1000px] h-[600px] bg-blue-600/5 blur-[180px] rounded-full -z-10"></div>
+        
+        <div class="mb-8 scarcity-indicator uppercase tracking-[0.2em] en">Phase 1 Selection: 4 Slots Remaining</div>
+
+        <h1 id="heroH" class="headline gradient-text mb-10">
+            توقف عن إدارة الرسائل، <br>ابدأ في إدارة الإمبراطورية.
+        </h1>
+        
+        <p id="heroP" class="text-gray-500 text-xl md:text-2xl max-w-4xl mb-16 leading-relaxed font-light">
+            نحن لا نصمم أدوات بسيطة؛ نحن نبني بنية تحتية رقمية ذاتية التشغيل تتولى المبيعات، الفلترة، والخدمة بنسبة 100% دون تدخل بشري.
+        </p>
+
+        <div class="flex flex-col md:flex-row gap-8">
+            <a href="https://wa.me/905016640020" class="btn-premium px-16 py-6 text-xl font-black uppercase">طلب تكامل النظام</a>
+            <a href="#ecosystem" class="px-16 py-6 border border-white/10 rounded-full text-xl font-black uppercase hover:bg-white/5 transition">رؤية المعمار الرقمي</a>
+        </div>
+    </section>
+
+    <section id="vision" class="py-32 px-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-4xl md:text-6xl font-black mb-10 leading-tight">لماذا تفقد 70% من مبيعاتك المحتملة؟</h2>
+                <p class="text-gray-500 text-lg mb-10 leading-relaxed">
+                    التأخر في الرد، نسيان المتابعة، والاعتماد على الجهد البشري المحدود هو ما يقتل نمو شركتك. نظامنا يضمن استجابة في أقل من 3 ثوانٍ، 24 ساعة في اليوم.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4 text-blue-500 font-bold"><i class="fa-solid fa-check-double"></i> <span>فلترة تلقائية للعملاء غير الجادين</span></div>
+                    <div class="flex items-center gap-4 text-blue-600 font-bold"><i class="fa-solid fa-check-double"></i> <span>جدولة مواعيد فورية في تقويمك</span></div>
+                    <div class="flex items-center gap-4 text-blue-700 font-bold"><i class="fa-solid fa-check-double"></i> <span>تحويل المحادثات إلى مبيعات مؤكدة</span></div>
+                </div>
+            </div>
+            <div class="alpha-panel p-2 flex items-center justify-center aspect-square border-dashed border-2 opacity-30">
+                <i class="fa-solid fa-shield-halved text-9xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="ecosystem" class="py-32 px-10 bg-white/[0.01]">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-20">
+                <h2 class="text-4xl md:text-7xl font-black mb-6">المنظومة السيادية (Alpha-Sync™)</h2>
+                <p class="text-gray-600 en tracking-widest uppercase">Proprietary Full-Stack Integration</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="alpha-panel p-12">
+                    <div class="text-3xl font-black mb-6 text-blue-500">I.</div>
+                    <h3 class="text-2xl font-bold mb-4">بوابة التواصل الذكية</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">أتمتة كاملة لمنصات WhatsApp و Instagram DM. النظام يفهم نية العميل، يجيب على الاستفسارات، ويغلق الصفقات بذكاء فطري.</p>
+                </div>
+                <div class="alpha-panel p-12 border-blue-500/20">
+                    <div class="text-3xl font-black mb-6 text-blue-600">II.</div>
+                    <h3 class="text-2xl font-bold mb-4">محرك المتابعة الآلي</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">لن يضيع عميل بعد اليوم. يقوم النظام بمتابعة العملاء عبر البريد و CRM بشكل دوري حتى يتم إتمام عملية البيع.</p>
+                </div>
+                <div class="alpha-panel p-12">
+                    <div class="text-3xl font-black mb-6 text-blue-700">III.</div>
+                    <h3 class="text-2xl font-bold mb-4">نظام الفلترة والتقييم</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">فرز تلقائي للعملاء بناءً على الميزانية والاهتمام، ليركز فريقك البشري فقط على الصفقات "عالية القيمة".</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-40 px-10 text-center">
+        <h2 class="text-5xl md:text-[120px] font-black mb-12 leading-none opacity-10 en">NO RISK. ONLY SCALE.</h2>
+        <p id="guaranteeT" class="text-2xl md:text-4xl font-bold max-w-5xl mx-auto leading-snug">
+            نحن لا نبيع "ساعات عمل"؛ نحن نبيع **بنية تحتية**. إذا لم يحقق النظام كفاءة تشغيلية ملموسة في أول 30 يوماً، فنحن نتحمل المسؤولية الكاملة.
+        </p>
+    </section>
+
+    <footer id="integrate" class="py-32 border-t border-white/5 px-10">
+        <div class="max-w-7xl mx-auto flex flex-col items-center">
+            <div class="mb-10 text-blue-500 font-black tracking-widest uppercase en text-xs">Direct Founder Access</div>
+            <a href="tel:905016640020" class="text-4xl md:text-7xl font-black en mb-16 hover:text-blue-500 transition tracking-tighter">+90 501 664 00 20</a>
+            
+            <div class="flex flex-col md:flex-row justify-between w-full border-t border-white/5 pt-20 gap-10">
+                <div class="text-gray-700 text-[10px] en tracking-[0.5em] uppercase">Habbuşalpha Systems &copy; 2026 | Maraş - Dubai - Riyadh</div>
+                <div class="flex gap-8">
+                    <a href="https://wa.me/905016640020" class="text-xs font-bold hover:text-blue-500">CONSULTATION</a>
+                    <a href="#" class="text-xs font-bold hover:text-blue-500 opacity-20">SYSTEM STATUS: OPTIMAL</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const content = {
+            ar: {
+                heroH: "توقف عن إدارة الرسائل، <br>ابدأ في إدارة الإمبراطورية.",
+                heroP: "نحن لا نصمم أدوات بسيطة؛ نحن نبني بنية تحتية رقمية ذاتية التشغيل تتولى المبيعات، الفلترة، والخدمة بنسبة 100% دون تدخل بشري."
+            },
+            en: {
+                heroH: "Stop Managing Messages, <br>Start Managing the Empire.",
+                heroP: "We don't build simple tools; we construct autonomous digital infrastructures that handle 100% of sales, filtering, and service."
+            }
+        };
+
+        function setL(l) {
+            const h = document.getElementById('mainHtml');
+            h.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+            h.setAttribute('lang', l);
+            document.getElementById('heroH').innerHTML = content[l].heroH;
+            document.getElementById('heroP').innerHTML = content[l].heroP;
+        }
+    </script>
+</body>
+</html>
